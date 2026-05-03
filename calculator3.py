@@ -109,3 +109,19 @@ for j in range(4):
 
 root.mainloop()
 
+root.mainloop()
+i in range(6):
+    root.grid_rowconfigure(i, weight=1)
+for j in range(4):
+    root.grid_columnconfigure(j, weight=1)
+
+root.mainloop()
+
+root.mainloop()
+i in range(6):
+    root.grid_rowconfigure(i, weight=1)
+for j in range(4):
+    root.grid_columnconfigure(j, weight=1)
+
+root.mainloop()
+
